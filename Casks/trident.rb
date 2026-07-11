@@ -19,8 +19,10 @@ cask "trident" do
   ]
 
   caveats <<~EOS
-    Trident is not code-signed yet. If macOS blocks the first launch,
-    right-click trident.app and choose Open, or run:
+    Trident is not code-signed yet, so macOS reports the quarantined app
+    as "damaged". Install with the quarantine flag disabled:
+      brew install --cask --no-quarantine deekahy/tap/trident
+    or clear the flag after installing:
       xattr -dr com.apple.quarantine /Applications/trident.app
   EOS
 end
