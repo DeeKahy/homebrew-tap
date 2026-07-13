@@ -1,6 +1,6 @@
 cask "trident" do
-  version "0.1.0"
-  sha256 "450d3e0dabeae1e645d3927170bd02fe8fc43fe92dede89cc44ef23128b15f83"
+  version "0.1.1"
+  sha256 "165f2513fff1f357e937ec0c00ea7202553eca2ad0d42038b13eacad918e2cbd"
 
   url "https://github.com/DeeKahy/trident/releases/download/v#{version}/trident_#{version}_aarch64.dmg"
   name "Trident"
