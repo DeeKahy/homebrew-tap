@@ -1,9 +1,18 @@
 # DeeKahy's Homebrew tap
 
 ```sh
+brew install --cask deekahy/tap/cornflux
 brew install --cask deekahy/tap/toolshot
+brew install --cask deekahy/tap/trident
 ```
 
-Toolshot is unsigned for now, so either allow it under System Settings,
-Privacy and Security after the first launch attempt, or install with
-`--no-quarantine` to skip the Gatekeeper prompt entirely.
+These apps are not code-signed with a paid Developer certificate yet, so macOS
+quarantines them and may report a fresh install as "damaged" on first launch.
+Clear the quarantine flag after installing, for example:
+
+```sh
+xattr -dr com.apple.quarantine /Applications/CornFlux.app
+```
+
+or open the app once, let macOS block it, then click Open Anyway under
+System Settings, Privacy and Security.
