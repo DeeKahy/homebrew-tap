@@ -1,6 +1,6 @@
 cask "cornflux" do
   version "0.1.0"
-  sha256 "817c26529c93584a2946aa059c55e26c09d9abb91d9d3e0cd613014696fc285d"
+  sha256 "ef92f4c31b6d8cf432fecf029f5244e029b6eaeea934c2e9db4a4929a9a2ee63"
 
   url "https://github.com/DeeKahy/fluxer-apple/releases/download/v#{version}/CornFlux-macOS-Universal.dmg"
   name "CornFlux"
